@@ -65,7 +65,7 @@
 <summary>$\color{#FFFFFF}{\textsf{ㅤㅤㅤㅤㅤ DNI LIST and/or BYI! 　.♯┆ㅤㅤㅤㅤㅤ}}$</summary>
 <br>
     <div align="center">
-    $${\color{#778db8} proshippers - darkshippers! 　,　neon@zi’s . }$$
+    $${\color{#778db8} proshippers - darkshippers!(iwec/dni) 　,　neon@zi’s . }$$
     <br>
       $${\color{#9bb0d8} maga　/　trump　riders ㅤㅤ}$$
     <br>
